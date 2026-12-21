@@ -1,12 +1,12 @@
 Instance: height
 InstanceOf: EEVJLHeight
 Title: "Example height"
-Description: "A example of a height."
+Description: "Example for a height."
 
 * status = #final
 
 * category = $observation-category#vital-signs
-* code.coding.code = $sct#1153637007 "Body height"
+* code.coding.code = $sct#50373000 "Body height measure"
 
 * subject = Reference(patient)
 * effectiveDateTime = "2026-09-18T08:28:17-02:00"

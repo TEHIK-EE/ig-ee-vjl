@@ -1,10 +1,10 @@
 ## NB!
-Tegemist on mustandiga, mitte kasutada arendustes!
+See on mustand juurutusjuhend, muudatusi toimub pidevalt, mitte veel kasutada. 
 This is a draft IG!
 
 [//]: # (REPLACE_ME: Should replace with domain specific introduction)
 ### Intro
-Vähiandmete juhtimislaud Implementation Guide
+Vähiandmete juhtimislaud IG
 
 #### Source code
 [//]: # (REPLACE_ME: Use project specific GitHub repository URL)

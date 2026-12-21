@@ -1,7 +1,7 @@
 Instance: biomarker
 InstanceOf: EEVJLBiomarker
 Title: "Example Biomarker"
-Description: "A example of a biomarker."
+Description: "Example for biomarker."
 
 * identifier[0].value = "123456"
 * status = #final

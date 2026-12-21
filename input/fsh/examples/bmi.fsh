@@ -1,7 +1,7 @@
 Instance: BMI
 InstanceOf: EEVJLBMI
 Title: "Example BMI"
-Description: "A example of a BMI."
+Description: "Example for BMI."
 
 * status = #final
 

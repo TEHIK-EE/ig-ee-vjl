@@ -6,7 +6,7 @@ Description: "Performance status (Karnofsky score) profile for vjl."
 
 * ^status = #draft
 //* ^experimental = true
-* code = $sct#761869008 "Karnofsky Performance Status score" //Ühtlustada snomed koodid, hetkel eri hierarhiatest
+* code = $sct#761869008 "Karnofsky Performance Status score" //Ühtlustada snomed koodid, hetkel eri hierarhiatest, siin on ka observable entity olemas
 * category 0..1
 * category.coding 1..1
 * category.coding = $observation-category#survey

@@ -1,7 +1,7 @@
 Instance: weight
 InstanceOf: EEVJLWeight
 Title: "Example weight"
-Description: "A example of a BMI."
+Description: "Example for weight."
 
 * status = #final
 

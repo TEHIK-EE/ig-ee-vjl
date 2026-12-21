@@ -1,7 +1,7 @@
 Instance: patient
 InstanceOf: EEVJLPatient
 Title: "Example Patient"
-Description: "A example of a patient."
+Description: "Example patient."
 
 //* id = "example"
 * gender = #female

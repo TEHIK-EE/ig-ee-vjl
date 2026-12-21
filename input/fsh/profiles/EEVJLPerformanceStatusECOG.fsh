@@ -6,7 +6,7 @@ Description: "Performance status (ECOG scale) profile for vjl."
 
 * ^status = #draft
 //* ^experimental = true
-* code = $sct#424122007 "Eastern Cooperative Oncology Group performance status finding"
+* code = $sct#424122007 "Eastern Cooperative Oncology Group performance status finding" //kas findingu sct või observable entity
 * category 0..1
 * category.coding 1..1
 * category.coding = $observation-category#survey

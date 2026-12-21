@@ -28,5 +28,5 @@ Description: "Cancer Diagnosis profile for vjl."
 
 
 //puudu:
-//CCI indeks
-//dibeedi diagnoosid esinemine
+//CCI indeks-- kas see peab ainult mingi üks numbriline andmeväli olema, või mis selle täpne sisu on?
+//dibeedi diagnoosid esinemine -  sama küsimus siin, mis selle täpne sisu olema peaks, kas ainult boolean või ka midagi muud, kas siin kuvatakse diagnoose välja?

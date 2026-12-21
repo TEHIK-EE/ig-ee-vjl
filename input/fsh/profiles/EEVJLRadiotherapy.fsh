@@ -20,7 +20,7 @@ Description: "Radiotherapy profile for vjl."
 * occurrence[x] only Period
 * occurrence[x] ^short = "Kiiritusravi alguse ja lõpu aeg"
 * extension contains EEVJLRadiotherapyDose named dose 1..1   //kordsus?
-* extension[dose].value[x] only string
+* extension[dose].value[x] only Quantity
 * extension[dose] ^short = "Kiiritusravi doos"
 * location only Reference(EESPDLocation)
 * location ^short = "Kiiritusravi raviasutus"

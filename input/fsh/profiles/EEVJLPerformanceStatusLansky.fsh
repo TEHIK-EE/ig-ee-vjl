@@ -6,7 +6,7 @@ Description: "Performance status (Lansky score) profile for vjl."
 
 * ^status = #draft
 //* ^experimental = true
-//* code = $sct#?? "??"  Lanskyl ei ole LOINCi ega SNOMEDit (mCode??)
+//* code = $sct#?? "??"  Lanskyl ei ole LOINCi ega SNOMEDit, pole ka teistel riikidel snomedis. mCode kasutab usa nci thesaurus koodi 
 * category 0..1
 * category.coding 1..1
 * category.coding = $observation-category#survey

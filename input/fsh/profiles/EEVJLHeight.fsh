@@ -5,7 +5,7 @@ Title: "EE VJL Height"
 Description: "Height profile for vjl."
 
 //* status = #draft
-* code = $sct#1153637007 "Body height"
+* code = $sct#50373000 "Body height measure"
 * category 0..1
 * category.coding 1..1
 * category.coding = $observation-category#vital-signs

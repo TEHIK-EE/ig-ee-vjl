@@ -1,7 +1,7 @@
 Instance: BodySurfaceArea
 InstanceOf: EEVJLBodySurfaceArea
 Title: "Example Body Surface Area"
-Description: "A example of a body surface area."
+Description: "Example for body surface area."
 
 * status = #final
 
