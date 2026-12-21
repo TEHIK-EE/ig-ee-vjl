@@ -1,0 +1,21 @@
+{
+  "resourceType" : "ResearchStudy",
+  "id" : "clinicaltrial",
+  "meta" : {
+    "profile" : ["https://fhir.ee/vjl/StructureDefinition/ee-vjl-clinical-trial"]
+  },
+  "language" : "en",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ResearchStudy clinicaltrial</b></p><a name=\"clinicaltrial\"> </a><a name=\"hcclinicaltrial\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-ee-vjl-clinical-trial.html\">EE VJL Clinical trial</a></p></div><p><b>identifier</b>: <code>https://eurdact.ema.europa.eu</code>/123456, <code>https://ravimiamet.ee</code>/654321</p><p><b>status</b>: final</p></div>"
+  },
+  "identifier" : [{
+    "system" : "https://eurdact.ema.europa.eu",
+    "value" : "123456"
+  },
+  {
+    "system" : "https://ravimiamet.ee",
+    "value" : "654321"
+  }],
+  "status" : "final"
+}

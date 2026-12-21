@@ -1,0 +1,60 @@
+# ee.fhir.vjl#0.1.0: VJL - Vähiandmete juhtimislaud(en)
+
+## Pages
+
+* [Home](en/index.md)
+* [Downloads](en/downloads.md)
+* [Contacts](en/contacts.md)
+* [Diagram examples](en/page1.md)
+* [Sample page 2](en/page2.md)
+* [Search](en/search.md)
+* [Artifacts Summary](en/artifacts.md)
+
+## Resources
+
+### Resource Profiles
+
+* [EE VJL Biomarker](en/StructureDefinition-ee-vjl-biomarker.md)
+* [EE VJL BMI](en/StructureDefinition-ee-vjl-bmi.md)
+* [EE VJL Body surface area](en/StructureDefinition-ee-vjl-body-surface-area.md)
+* [EE VJL Cancer Diagnosis](en/StructureDefinition-ee-vjl-cancer-diagnosis.md)
+* [EE VJL Clinical trial consent](en/StructureDefinition-ee-vjl-clinical-trial-consent.md)
+* [EE VJL Clinical trial subject](en/StructureDefinition-ee-vjl-clinical-trial-subject.md)
+* [EE VJL Clinical trial](en/StructureDefinition-ee-vjl-clinical-trial.md)
+* [EE VJL onsultation](en/StructureDefinition-ee-vjl-consultation.md)
+* [EE VJL Coverage](en/StructureDefinition-ee-vjl-coverage.md)
+* [EE VJL Foreign Treatment](en/StructureDefinition-ee-vjl-foreign-treatment.md)
+* [EE VJL Height](en/StructureDefinition-ee-vjl-height.md)
+* [EE VJL Medication](en/StructureDefinition-ee-vjl-medication.md)
+* [EE VJL Menopause status](en/StructureDefinition-ee-vjl-menopause-status.md)
+* [EE VJL Patient](en/StructureDefinition-ee-vjl-patient.md)
+* [EE VJL Performance status ECOG](en/StructureDefinition-ee-vjl-performance-status-ecog.md)
+* [EE VJL Performance status Karnofsky](en/StructureDefinition-ee-vjl-performance-status-karnofsky.md)
+* [EE VJL Performance status Lansky](en/StructureDefinition-ee-vjl-performance-status-lansky.md)
+* [EE VJL Radiotherapy](en/StructureDefinition-ee-vjl-radiotherapy.md)
+* [EE VJL Surgeries](en/StructureDefinition-ee-vjl-surgeries.md)
+* [EE VJL Systemic Therapy record](en/StructureDefinition-ee-vjl-systemic-therapy-record.md)
+* [EE VJL TNM](en/StructureDefinition-ee-vjl-tnm.md)
+* [EE VJL Treatment](en/StructureDefinition-ee-vjl-treatment.md)
+* [EE VJL Weight](en/StructureDefinition-ee-vjl-weight.md)
+
+### Extensions
+
+* [EE VJL Diagnosis Method](en/StructureDefinition-ee-vjl-diagnosis-method.md)
+* [EE VJL Foreign Treatment Summary](en/StructureDefinition-ee-vjl-foreign-treatment-summary.md)
+* [EE VJL Morphology](en/StructureDefinition-ee-vjl-morphology.md)
+* [EE VJL Radiotherapy Dose](en/StructureDefinition-ee-vjl-radiotherapy-dose.md)
+
+### ImplementationGuides
+
+* [VJL - Vähiandmete juhtimislaud](en/ImplementationGuide-ee.fhir.vjl.md)
+
+### Examples
+
+* [BMI (Observation)](en/Observation-BMI.md)
+* [BodySurfaceArea (Observation)](en/Observation-BodySurfaceArea.md)
+* [biomarker (Observation)](en/Observation-biomarker.md)
+* [height (Observation)](en/Observation-height.md)
+* [weight (Observation)](en/Observation-weight.md)
+* [patient (Patient)](en/Patient-patient.md)
+* [clinicaltrial (ResearchStudy)](en/ResearchStudy-clinicaltrial.md)
